@@ -37,7 +37,7 @@ My research focuses on Redirected Walking (RDW) and Virtual Reality (VR), partic
 
 - Redirected Walking with Online Cybersickness Estimation and Closed-Loop Gain Control, **Peng-Hui Yuan**, Qiang Tong, Wen-Yu Guo, Shang-Ming Zhu, Jin-Feng Li, Christian Sandor, Song-Hai Zhang, Sen-Zhe Xu, *IEEE VR* (CCF-A), 2027, **Accepted**.
 
-- Audiovisual Discrepancies in Large-Scale VR: Impact of Physical Sound Source Distance, Wen-Yu Guo, Sen-Zhe Xu, Qiang Tong, Jin-Feng Li, **Peng-Hui Yuan**, Shang-Ming Zhu, Song-Hai Zhang, *IEEE Transactions on Visualization and Computer Graphics (TVCG)* (CCF-A).
+- [Audiovisual Discrepancies in Large-Scale VR: Impact of Physical Sound Source Distance](https://www.computer.org/csdl/journal/tg/5555/01/11789399/2lkFxSoZjl6), Wen-Yu Guo, Sen-Zhe Xu, Qiang Tong, Jin-Feng Li, **Peng-Hui Yuan**, Shang-Ming Zhu, Song-Hai Zhang, *IEEE Transactions on Visualization and Computer Graphics (TVCG)* (CCF-A).
 
 - Mitigating Short Walks Between Resets: Proactive Reset for Multi-User Redirected Walking, Shang-Ming Zhu, Qiang Tong, Sen-Zhe Xu, Jin-Feng Li, **Peng-Hui Yuan**, Wen-Yu Guo, Jun-Yu Wu, Song-Hai Zhang, *ICXR* (CCF-C), 2026.
 
