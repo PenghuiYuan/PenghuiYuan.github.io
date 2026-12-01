@@ -24,6 +24,7 @@ My research focuses on Redirected Walking (RDW) and Virtual Reality (VR), partic
 
 
 # 🔥 News
+- **2026.12**: First-author paper accepted by IEEE VR 2027 (CCF-A).
 - **2026.09**: Received the National Scholarship (Top 1%).
 - **2026.09**: Two papers submitted to IEEE VR 2027.
 - **2026.09**: Two papers accepted by ICXR 2026.
@@ -34,7 +35,7 @@ My research focuses on Redirected Walking (RDW) and Virtual Reality (VR), partic
 # 📝 Publications 
 - [Predictor-Dependent Reference-Frame Selection for Trajectory Forecasting under Redirected Walking](https://ieeexplore.ieee.org/document/11764374), **Peng-Hui Yuan**, Sen-Zhe Xu, Qiang Tong, Jin-Feng Li, Ling-Long Zou, Er-Xia Luo, Song-Hai Zhang, Fang-Lue Zhang, *IEEE ISMAR* (CCF-B), 2026.
 
-- Redirected Walking with Online Cybersickness Estimation and Closed-Loop Gain Control, **Peng-Hui Yuan**, Qiang Tong, Wen-Yu Guo, Shang-Ming Zhu, Jin-Feng Li, Christian Sandor, Song-Hai Zhang, Sen-Zhe Xu, *IEEE VR* (CCF-A), **Under Review**.
+- Redirected Walking with Online Cybersickness Estimation and Closed-Loop Gain Control, **Peng-Hui Yuan**, Qiang Tong, Wen-Yu Guo, Shang-Ming Zhu, Jin-Feng Li, Christian Sandor, Song-Hai Zhang, Sen-Zhe Xu, *IEEE VR* (CCF-A), 2027, **Accepted**.
 
 - Audiovisual Discrepancies in Large-Scale VR: Impact of Physical Sound Source Distance, Wen-Yu Guo, Sen-Zhe Xu, Qiang Tong, Jin-Feng Li, **Peng-Hui Yuan**, Shang-Ming Zhu, Song-Hai Zhang, *IEEE Transactions on Visualization and Computer Graphics (TVCG)* (CCF-A).
 
@@ -110,7 +111,7 @@ My research focuses on Redirected Walking (RDW) and Virtual Reality (VR), partic
   - Evaluated SingularTrajectory, AgentFormer, PECNet, and EKF with subject-wise five-fold cross-validation, zero-shot transfer, and fine-tuning.
   - Found that learning-based predictors generally favored PE coordinates, whereas EKF favored VE coordinates. Mixed-frame fine-tuning reduced AgentFormer's normalized average displacement error by 22.2% in both VE and PE compared with the zero-shot baseline.
 
-- **Online Cybersickness Estimation and Closed-Loop Gain Control** — IEEE VR, Under Review
+- **Online Cybersickness Estimation and Closed-Loop Gain Control** — IEEE VR 2027, Accepted
   - Developed an LSTM-based online cybersickness estimator using physical and virtual motion data, updating Fast Motion Sickness Scale (FMS) estimates every 0.5 seconds.
   - Designed a closed-loop controller that dynamically adjusts RDW translation gains according to estimated FMS levels.
   - In a study with 20 participants, reduced mean FMS by 51.5% and the change in Simulator Sickness Questionnaire (SSQ) Total score by 57.7% compared with conventional ZigZag redirection.
